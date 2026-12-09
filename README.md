@@ -11,7 +11,7 @@ Hi, I'm Diogo 🧑‍💻.
 ! 📖 Programming languages, data analysis, functional, web development
 ```
 
-#### 👉 *[diogow.com.br](https://diogow.com.br/)* 
+#### 👉 *[diogoww.github.io](https://diogoww.github.io/)* 
 
 <Youre doing great>
 <Good things will come to you>
